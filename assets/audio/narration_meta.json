@@ -1,0 +1,232 @@
+[
+  {
+    "id": "scene1",
+    "title": "PEMBUKA: MASALAH SAMPAH",
+    "audio_duration": 23.6,
+    "wav": "assets/audio/scene1.wav",
+    "phrases": [
+      {
+        "id": "1a1",
+        "offset_sec": 0.0,
+        "duration_sec": 6.29,
+        "end_sec": 6.29,
+        "spoken": "Sampurasun, wargi Kelurahan Lebak Gede, khususnya di er we delapan sampai er we sebelas. Kumaha damang?",
+        "asr": "Sampurasun wargi Kelurahan Lebak Dede khususnya di RW-8 sampai RW-11 Kumahadamang.",
+        "match_score": 0.969,
+        "wav": "assets/audio/scene1_1a1.wav"
+      },
+      {
+        "id": "1a2",
+        "offset_sec": 6.59,
+        "duration_sec": 4.01,
+        "end_sec": 10.6,
+        "spoken": "Setiap hari teh, kita menghasilkan sampah dari aktivitas rumah tangga.",
+        "asr": "Setiap hari teh kita mau hasilkan sampah dari aktivitas rumah tangga.",
+        "match_score": 0.956,
+        "wav": "assets/audio/scene1_1a2.wav"
+      },
+      {
+        "id": "1b",
+        "offset_sec": 10.9,
+        "duration_sec": 4.81,
+        "end_sec": 15.71,
+        "spoken": "Mulai dari sisa makanan, plastik kemasan, hingga barang yang sudah tidak terpakai.",
+        "asr": "Mulai dari sisa makanan plastik kemasan hingga barang yang sudah tidak terpakai.",
+        "match_score": 1.0,
+        "wav": "assets/audio/scene1_1b.wav"
+      },
+      {
+        "id": "1c",
+        "offset_sec": 16.01,
+        "duration_sec": 7.59,
+        "end_sec": 23.6,
+        "spoken": "Nah, kalau semuanya langsung dibuang tanpa dipilah mah, jumlah sampah yang masuk ke te pe es dan te pe a bakal terus bertambah, atuh.",
+        "asr": "Nah, kalau semuanya langsung dibuang tanpa ditilamah, jumlah sampah yang masuk ke TPS dan TPA bakal terus bertambah atuh.",
+        "match_score": 0.983,
+        "wav": "assets/audio/scene1_1c.wav"
+      }
+    ]
+  },
+  {
+    "id": "scene2",
+    "title": "MENGENAL JENIS SAMPAH",
+    "audio_duration": 30.99,
+    "wav": "assets/audio/scene2.wav",
+    "phrases": [
+      {
+        "id": "2a",
+        "offset_sec": 0.0,
+        "duration_sec": 4.83,
+        "end_sec": 4.83,
+        "spoken": "Biar gampang mah, sampah rumah tangga teh dapat kita bagi menjadi empat jenis.",
+        "asr": "biar gampang masampar rumah tangga teh dapat kita bagi menjadi 4 jenis",
+        "match_score": 0.972,
+        "wav": "assets/audio/scene2_2a.wav"
+      },
+      {
+        "id": "2b",
+        "offset_sec": 5.13,
+        "duration_sec": 5.55,
+        "end_sec": 10.68,
+        "spoken": "Pertama, sampah organik, dari sisa makhluk hidup, seperti kulit buah dan sisa sayuran.",
+        "asr": "pertama sampah organik dari sisa mahluk hidup seperti kulit buah dan sisa sayuran.",
+        "match_score": 0.994,
+        "wav": "assets/audio/scene2_2b.wav"
+      },
+      {
+        "id": "2c",
+        "offset_sec": 10.98,
+        "duration_sec": 6.43,
+        "end_sec": 17.41,
+        "spoken": "Kedua, sampah anorganik, seperti botol plastik, kardus, dan kaleng, masih bisa dimanfaatkan atau didaur ulang.",
+        "asr": "Kedua sampah anorganik seperti botol plastik, kardus dan kaleng masih bisa dimanfaatkan atau di daur ulang.",
+        "match_score": 0.995,
+        "wav": "assets/audio/scene2_2c.wav"
+      },
+      {
+        "id": "2d",
+        "offset_sec": 17.71,
+        "duration_sec": 6.33,
+        "end_sec": 24.04,
+        "spoken": "Ketiga, sampah residu, seperti popok bekas dan tisu kotor, umumnya tidak dapat didaur ulang di fasilitas yang ada.",
+        "asr": "Ketiga, sampah residu seperti popok bekas dan tisu kotor umumnya tidak dapat di daur ulang di fasilitas yang ada.",
+        "match_score": 0.995,
+        "wav": "assets/audio/scene2_2d.wav"
+      },
+      {
+        "id": "2e",
+        "offset_sec": 24.34,
+        "duration_sec": 6.65,
+        "end_sec": 30.99,
+        "spoken": "Keempat, sampah be tiga, seperti baterai dan bahan kimia tertentu, harus dipisah ya wargi, karena butuh penanganan khusus.",
+        "asr": "ke 4 sampai B3 seperti baterai dan bahan kimia tertentu harus dipisah ya wargi karena butuh penanganan khusus.",
+        "match_score": 0.986,
+        "wav": "assets/audio/scene2_2e.wav"
+      }
+    ]
+  },
+  {
+    "id": "scene3",
+    "title": "CARA MENGELOLA SAMPAH",
+    "audio_duration": 23.55,
+    "wav": "assets/audio/scene3.wav",
+    "phrases": [
+      {
+        "id": "3a",
+        "offset_sec": 0.0,
+        "duration_sec": 4.55,
+        "end_sec": 4.55,
+        "spoken": "Nah, setelah dipilah teh, setiap sampah punya cara pengelolaan yang berbeda.",
+        "asr": "Nah setelah dipilah teh setiap sampah punya cara pengelolaan yang berbeda.",
+        "match_score": 1.0,
+        "wav": "assets/audio/scene3_3a.wav"
+      },
+      {
+        "id": "3b",
+        "offset_sec": 4.85,
+        "duration_sec": 2.85,
+        "end_sec": 7.7,
+        "spoken": "Sampah organik dapat diolah menjadi kompos.",
+        "asr": "Sampah organic dapat diolah menjadi kompos.",
+        "match_score": 0.976,
+        "wav": "assets/audio/scene3_3b.wav"
+      },
+      {
+        "id": "3c",
+        "offset_sec": 8.0,
+        "duration_sec": 6.29,
+        "end_sec": 14.29,
+        "spoken": "Sampah anorganik yang masih bernilai, dikumpulkan bersih dan kering, lalu disalurkan ke bank sampah atau pengepul.",
+        "asr": "Sampa anorganik yang masih bernilai dikumpulkan bersih dan kering, lalu disalurkan ke bang sampah atau pengepul.",
+        "match_score": 0.986,
+        "wav": "assets/audio/scene3_3c.wav"
+      },
+      {
+        "id": "3d",
+        "offset_sec": 14.59,
+        "duration_sec": 4.33,
+        "end_sec": 18.92,
+        "spoken": "Sampah residu mah dibuang melalui layanan pengangkutan sampah.",
+        "asr": "Sampah resi rumah dibuang melalui layanan pengangkutan sampah.",
+        "match_score": 0.967,
+        "wav": "assets/audio/scene3_3d.wav"
+      },
+      {
+        "id": "3e",
+        "offset_sec": 19.22,
+        "duration_sec": 4.33,
+        "end_sec": 23.55,
+        "spoken": "Sedangkan sampah be tiga wajib disimpan terpisah dan ditangani secara khusus.",
+        "asr": "Sedangkan sampah B3 wajib disimpan terpisah dan ditangani secara khusus.",
+        "match_score": 1.0,
+        "wav": "assets/audio/scene3_3e.wav"
+      }
+    ]
+  },
+  {
+    "id": "scene4",
+    "title": "MANFAAT MENGURANGI SAMPAH KE TPS/TPA",
+    "audio_duration": 13.13,
+    "wav": "assets/audio/scene4.wav",
+    "phrases": [
+      {
+        "id": "4a",
+        "offset_sec": 0.0,
+        "duration_sec": 7.95,
+        "end_sec": 7.95,
+        "spoken": "Dengan memilah dan mengolah sampah dari rumah, kita teh dapat mengurangi jumlah sampah yang harus diangkut ke te pe es maupun te pe a.",
+        "asr": "Dengan memilah dan mengolah sampah dari rumah, kita teh dapat mengurangi jumlah sampah yang harus diangkut ke TPS maupun TPA.",
+        "match_score": 1.0,
+        "wav": "assets/audio/scene4_4a.wav"
+      },
+      {
+        "id": "4b",
+        "offset_sec": 8.25,
+        "duration_sec": 4.88,
+        "end_sec": 13.13,
+        "spoken": "Selain lingkungan bersih dan asri, sampah yang bermanfaat juga tidak terbuang sia-sia.",
+        "asr": "Selain lingkungan bersih dan asri sampah yang bermanfaat juga tidak terbuang sia-sia.",
+        "match_score": 1.0,
+        "wav": "assets/audio/scene4_4b.wav"
+      }
+    ]
+  },
+  {
+    "id": "scene5",
+    "title": "PENUTUP DAN AJAKAN",
+    "audio_duration": 13.59,
+    "wav": "assets/audio/scene5.wav",
+    "phrases": [
+      {
+        "id": "5a",
+        "offset_sec": 0.0,
+        "duration_sec": 3.75,
+        "end_sec": 3.75,
+        "spoken": "Hayu ah, wargi Lebak Gede, kita mulai dari kebiasaan sederhana.",
+        "asr": "Hayu-ahwargi lebak gede, kita mulai dari kebiasaan sederhana.",
+        "match_score": 0.992,
+        "wav": "assets/audio/scene5_5a.wav"
+      },
+      {
+        "id": "5b",
+        "offset_sec": 4.05,
+        "duration_sec": 5.69,
+        "end_sec": 9.74,
+        "spoken": "Pilah sampah dari rumah, olah yang bisa diolah, manfaatkan yang bernilai, dan buang residu dengan benar.",
+        "asr": "pilih sampah dari rumah olah yang bisa diolah manfaatkan yang bernilai dan buang residu dengan benar.",
+        "match_score": 0.99,
+        "wav": "assets/audio/scene5_5b.wav"
+      },
+      {
+        "id": "5c",
+        "offset_sec": 10.04,
+        "duration_sec": 3.55,
+        "end_sec": 13.59,
+        "spoken": "Karena lingkungan bersih teh adalah tanggung jawab kita bersama.",
+        "asr": "karena lingkungan bersiteh adalah tanggung jawab kita bersama.",
+        "match_score": 0.984,
+        "wav": "assets/audio/scene5_5c.wav"
+      }
+    ]
+  }
+]
